@@ -47,13 +47,7 @@ Built with `-march=znver5`, for Zen5 (Ryzen AI 300 and 400 series) only. On top 
 
 Recommended for: ThinkPad T14 G5-G6, T14s G5-G6, T16 G3, P14s G5-G6, E14 G8
 
-### lowadetcom
-My personal build, made for exactly one machine: **ThinkPad P14s Gen 6 AMD** (Ryzen AI 7 PRO 350, Radeon 860M). Same as zen5, plus:
-- only the MediaTek MT7925 WiFi driver, every other WiFi driver is gone
-- amdgpu built into the kernel instead of being a module
-- no touchscreen or pen drivers
-
-Don't use it on anything else. lowadetcom is for arch only, because it needs mkinitcpio (see below why).
+### lowadetcom (my personal build for the P14s Gen 6) isn't released anymore. It's my test bench now, I only build it when I'm trying something out, so it's not worth shipping and keeping up to date for everyone. Old releases still have it if you really want it.
 
 ---
 
